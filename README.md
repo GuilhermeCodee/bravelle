@@ -359,23 +359,3 @@ Padrão de Tráfego:
 ✅ Verifique filtros ativos na tabela. Clique em "Filtros" e limpe seleções.
 
 ---
-
-## 📞 Suporte
-
-Para dúvidas técnicas ou ajustes no painel:
-
-- **Email**: support@bravelle.online
-- **Docs**: Leia comentários no código da resource
-- **Panel**: Explore os botões - a maioria tem tooltips helpful
-
----
-
-## 🚀 Próximos Passos
-
-1. ✅ Importe seus leads atuais
-2. ✅ Configure segmentos de clientes
-3. ✅ Treie a equipe no fluxo do funil
-4. ✅ Comece a rastrear resultados
-5. ✅ Otimize based em dados
-
----
